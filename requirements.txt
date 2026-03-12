@@ -1,0 +1,15 @@
+# G1 SLAM Project — Python Dependencies
+# Install with: pip install -r requirements.txt --break-system-packages
+
+# Web server
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+websockets>=12.0
+
+# unitree_sdk2py must be installed separately from source:
+# pip install -e /home/guruadp/unitree_sdk2_python --break-system-packages
+# It pulls in: cyclonedds, numpy, opencv-python
+
+# ROS2 packages (installed via apt, not pip):
+# sudo apt install ros-humble-desktop
+# sudo apt install ros-humble-rmw-cyclonedds-cpp
